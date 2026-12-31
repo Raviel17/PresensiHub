@@ -1,0 +1,49 @@
+# === Python & Virtual Environments ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# === Environment & Logs ===
+.env
+.env.*
+*.log
+
+# === Node.js / Vite Frontend ===
+node_modules/
+frontend/node_modules/
+frontend/dist/
+.vite/
+*.local
+
+# === Biometric Dataset, Runtime Snapshots & Test Captures ===
+vision_ai/dataset/
+backend/app/snapshots/
+vision_ai/*.jpg
+vision_ai/*.png
+vision_ai/*.mp4
+vision_ai/*.avi
+*.yml
+
+# === Dokumen Skripsi, Referensi PDF, Diagram & Scratch ===
+dokumen_skripsi/
+diagram_skripsi/
+Daftar_Pustaka_PDF/
+contoh_skripsi/
+scratch/
+*.docx
+*.pdf
+
+# === OS & IDE ===
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
